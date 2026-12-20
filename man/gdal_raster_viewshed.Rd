@@ -62,7 +62,7 @@ gdal_raster_viewshed(
 
 \item{position}{Observer position. Format: \verb{<X,Y> or <X,Y,H>}. \code{2} to \code{3} value(s)}
 
-\item{height}{Observer height}
+\item{height}{Observer height (Default: \code{2})}
 
 \item{sd_filename}{Filename of standard-deviation raster (Dataset path)}
 

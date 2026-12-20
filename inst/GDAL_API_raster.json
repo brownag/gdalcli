@@ -2763,13 +2763,13 @@
         {
           "name":"input",
           "type":"dataset_list",
-          "description":"Input raster datasets",
+          "description":"Input raster dataset",
           "available_in_pipeline_step":false,
           "required":true,
           "packed_values_allowed":false,
           "repeated_arg_allowed":true,
           "min_count":0,
-          "max_count":2147483647,
+          "max_count":1,
           "category":"Base",
           "dataset_type":[
             "raster"
@@ -8735,6 +8735,7 @@
               "name":"height",
               "type":"real",
               "description":"Observer height",
+              "default":2.0,
               "required":false,
               "category":"Base"
             },
@@ -13157,6 +13158,7 @@
           "name":"height",
           "type":"real",
           "description":"Observer height",
+          "default":2.0,
           "required":false,
           "category":"Base"
         },
@@ -13643,7 +13645,6 @@
             "max_center_x",
             "max_center_y",
             "mean",
-            "median",
             "min",
             "minority",
             "min_center_x",

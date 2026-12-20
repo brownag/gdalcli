@@ -35,7 +35,7 @@ gdal_raster_footprint(
 )
 }
 \arguments{
-\item{input}{Input raster datasets (required). Can also be a \link{gdal_job} object to extend a pipeline}
+\item{input}{Input raster dataset (required). \code{0} to \code{1} value(s). Can also be a \link{gdal_job} object to extend a pipeline}
 
 \item{input_format}{Input formats (Character vector) (Advanced)}
 
